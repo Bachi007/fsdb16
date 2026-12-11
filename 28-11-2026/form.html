@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <header  style="background-color: powderblue;">
+<h1>Registration</h1> 
+<br>
+<h1>Form</h1>
+    </header>
+    
+    <label for="">Hello world</label>
+   <span>Hello world</span>
+
+    <div>
+        <details>
+            <summary>Show Registration</summary>
+
+            <fieldset>
+        <legend>this is Registration for account</legend>
+    <form>
+        <label for="uname">username <font color="red">*</font> </label>
+        <input type="text" id="uname" placeholder="enter username" 
+        pattern="[a-zA-Z]{3,15}" title="min 3 max 15 and only alphabets" required>
+        <br><br>
+        <label for="">password</label>
+        <input type="password" name="" id="">
+        <br><br>
+        <label for="">Email</label>
+        <input type="email" name="" id="" required>
+        <br><br>
+        <label for="">phone</label>
+        <input type="number" name="" id="">
+        <br><br>
+        <label for="">DOB</label>
+        <input type="datetime-local">
+        <br><br>
+        <label for="">upload resume</label>
+        <input type="file" name="" id="">
+        <br><br>
+        <label for="">City</label>
+        <select name="" id="">
+            <option value="hyd">Hyderabad</option>
+            <option value="chennai">Chennai</option>
+            <option value="">Benguluru</option>
+            <option value="">Pune</option>
+            <option value="">Noida</option>
+            <option value="">Gurgon</option>
+            <option value="">Goa</option>
+        </select>
+        <br><br>
+        <label for="">your college</label>
+        <input list="college">
+        <datalist id="college">
+            <option value="Andhra University">Andhra University</option>
+            <option value="Sri Venkateswara University">Sri Venkateswara University</option>
+            <option value="JNTUH">JNTUH</option>
+            <option value="Malla Reddy College">Malla Reddy College</option>
+            <option value="Mahendra college">Mahendra college</option>
+            <option value="">VJIT</option>
+            <option value="">CBIT</option>
+            <option value="">Gudlavelluru College</option>
+        </datalist>
+        <br><br>
+        <label for="">Gender</label>
+        <input type="radio" name="gen" id="">Male
+        <input type="radio" name="gen" id="">Female
+        <input type="radio" name="gen" id="">prefer not to say
+        <br><br>
+        <label for="">Languages known</label>
+        <input type="checkbox" name="" id="">C
+        <input type="checkbox" name="" id="">Java
+        <input type="checkbox" name="" id="">Python
+        <input type="checkbox" name="" id="">JavaScript
+        <br><br>
+        <label for="">Leave a feedback</label>
+        <textarea name="" id="" cols="40" rows="10"></textarea>
+       
+
+        <input type="submit" value="Registration">
+        <input type="reset" value="Cancel">
+
+    </form>
+    </fieldset>
+
+        </details>
+
+
+    </div>
+
+
+
+</body>
+
+</html>
